@@ -25,7 +25,7 @@ services:
   db:
     container_name: majlisna-db
     # 16.15-alpine3.24
-    image: postgres:16-alpine@sha256:cf78e76683b9ca8c5733cbbdce6c9262b45b6767934dd0a95e671f9a0fc20685
+    image: postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
     # Observability and a guard against stuck transactions (BDP-13):
     # - pg_stat_statements: query statistics. Preloading takes effect on a (re)start only,
     #   and the view also needs `CREATE EXTENSION IF NOT EXISTS pg_stat_statements;` once,
