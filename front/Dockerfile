@@ -61,7 +61,7 @@ RUN set -eu; \
     chmod -R a+rX dist
 
 # Stage 2: Production with Nginx
-FROM nginx:1.31.8-alpine@sha256:785835ea65db4bba6f021acc0f3be91b0fef76a53fe41f8588c6698d2aed0606 AS production
+FROM nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8 AS production
 
 # Re-declared: build args do not cross stage boundaries. These are the same values
 # the bundle above was built with, which is the point — the CSP allowlist and the
